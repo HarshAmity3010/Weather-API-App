@@ -11,8 +11,15 @@ A simple Python weather forecast application with a GUI.
 ## Setup
 
 1. Clone the repo
-2. Install dependencies: `pip install requests`
-3. Set API key: `set OPENWEATHER_API_KEY=your_key` (or it will use the default)
+2. Install dependencies:
+   ```bash
+   conda install requests python-dotenv
+   ```
+3. Create `.env` file in project root:
+   ```
+   OPENWEATHER_API_KEY=your_actual_api_key_here
+   ```
+4. Get your free API key from [OpenWeatherMap](https://openweathermap.org/api)
 
 ## Usage
 
@@ -20,10 +27,17 @@ A simple Python weather forecast application with a GUI.
 python weather.py
 ```
 
-Enter a city name and view the forecast!
+Enter a city name and view the 5-day forecast!
 
 ## Requirements
 
 - Python 3.x
 - requests library
-- OpenWeather API key
+- python-dotenv library
+- OpenWeather API key (free tier available)
+
+## Important
+
+- `.env` file is excluded from Git (see `.gitignore`)
+- Never commit API keys to version control
+- The app loads the API key from `.env` automatically
