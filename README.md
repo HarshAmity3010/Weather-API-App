@@ -1,4 +1,4 @@
-# Weather App
+# Weather API App
 
 A simple Python weather forecast application with a GUI.
 
