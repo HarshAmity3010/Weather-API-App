@@ -17,7 +17,6 @@ except ImportError:
 API_KEY = os.getenv("OPENWEATHER_API_KEY")
 GEOCODE_URL = "https://api.openweathermap.org/geo/1.0/direct"
 FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast"
-print(f"API_KEY loaded: {API_KEY}")  # Should show your key, not None
 
 
 def fetch_coordinates(city):
