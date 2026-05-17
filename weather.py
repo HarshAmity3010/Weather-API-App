@@ -19,7 +19,15 @@ GEOCODE_URL = "https://api.openweathermap.org/geo/1.0/direct"
 FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast"
 
 
+def require_api_key():
+    if not API_KEY:
+        raise ValueError(
+            "Missing OPENWEATHER_API_KEY. Create a .env file or set the environment variable before running the app."
+        )
+
+
 def fetch_coordinates(city):
+    require_api_key()
     if not city.strip():
         raise ValueError("Please enter a city name.")
 
@@ -43,6 +51,7 @@ def fetch_coordinates(city):
 
 
 def fetch_5day_3hour_forecast(lat, lon):
+    require_api_key()
     params = {
         "lat": lat,
         "lon": lon,

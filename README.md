@@ -15,7 +15,7 @@ A simple Python weather forecast application with a GUI.
    ```bash
    conda install requests python-dotenv
    ```
-3. Create `.env` file in project root:
+3. Copy `.env.example` to `.env` in the project root and add your key:
    ```
    OPENWEATHER_API_KEY=your_actual_api_key_here
    ```
@@ -41,3 +41,7 @@ Enter a city name and view the 5-day forecast!
 - `.env` file is excluded from Git (see `.gitignore`)
 - Never commit API keys to version control
 - The app loads the API key from `.env` automatically
+
+## Environment Example
+
+See [.env.example](.env.example) for the required variable names.
